@@ -194,7 +194,7 @@
           "id": "preparation",
           "title": "Prepare and check",
           "paragraphs": [
-            "In Studio, choose Releases → New release & drafts. Enter the release and track details, add cover artwork, then save. Upload a final WAV or FLAC master for each saved track. Check credits, permissions, explicit-content flags, existing identifiers and the proposed date together. Studio checks file structure and basic format requirements; it does not certify audio quality, ownership or store acceptance."
+            "In Studio, choose Releases → New release & drafts, then Single, EP or Album. Continue through Details, Artwork, Tracks and Review. Save your release and track details, then upload a final WAV or FLAC master for each saved track. Check credits, permissions, explicit-content flags, existing identifiers and the proposed date together. Studio checks file structure and basic format requirements; it does not certify audio quality, ownership or store acceptance."
           ]
         },
         {"id":"submit-studio","title":"Submit a fixed version for review","paragraphs":["Confirm your permission to share the recordings and artwork, then choose Submit release. The submission preserves the saved metadata and selected files as a revision. Awaiting review means a submission is already open; editing a private draft does not alter that submitted revision. Use Refresh release status to see the latest decision and any requested corrections. Acceptance for next steps is not delivery, publication, a signed contract or an approved partnership."]},
@@ -425,7 +425,7 @@
           "id": "private",
           "title": "What not to enter",
           "paragraphs": [
-            "Use the account page for sign-in and recovery, Artist profile for profile edits, and Settings → Overview to choose and reorder your shortcuts. Username changes are requests for review; your approved address stays in place until a replacement is approved. Legal identity corrections are reviewed separately and do not rewrite signed records. Never put passwords, signatures, payment-card details, bank details or tax documents in profile fields or public enquiries."
+            "Studio access is by invitation during the current rollout. Use the account page for email-and-password sign-in or recovery; public signup and Google sign-in are hidden. Home separates Overview, Shortcuts and Access. Settings → Overview lets you choose and reorder Home shortcuts. Artist profile holds profile edits; username and legal identity changes require their separate reviews and do not rewrite signed records. Never put passwords, signatures, payment-card details, bank details or tax documents in profile fields or public enquiries."
           ]
         }
       ]
