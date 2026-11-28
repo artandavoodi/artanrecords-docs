@@ -400,6 +400,21 @@
       "category": "Artist guidance",
       "sections": [
         {
+          "id": "images",
+          "title": "Header and portrait",
+          "paragraphs": [
+            "Artist profile keeps the header image separate from your circular portrait. Choose the camera control to upload, crop and review an image before saving. The portrait's interface background and outline are not added to the uploaded photograph. Your public-image choices apply to your Artanrecords artist page, not automatically to Apple Music or other streaming-service profiles."
+          ],
+          "links": [{"label":"Apple Music artist image guidance","url":"https://artists.apple.com/support/1104-artist-image-guidelines"}]
+        },
+        {
+          "id": "notifications",
+          "title": "Notifications and history",
+          "paragraphs": [
+            "Notifications belong to your account, not to one contract. A new agreement on an existing account does not erase its previous notices. Mark an item as read, or choose Mark all as read, to move prior notices into History without deleting the underlying record. A newly created artist account has no inherited notification history from other artists."
+          ]
+        },
+        {
           "id": "status",
           "title": "What you can use",
           "paragraphs": [
