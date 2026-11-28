@@ -7,6 +7,9 @@ execFileSync(process.execPath,['foundation/build.mjs'],{stdio:'inherit'});
 for(let i=0;i<paths.length;i++)if(before[i]!==await readFile(paths[i],'utf8'))throw Error('Stale generated output: '+paths[i]);
 for(const path of config.pages){const html=await readFile(path.path.slice(1)+'index.html','utf8');if((html.match(/<h1>/g)||[]).length!==1||html.includes('{{'))throw Error('Invalid document');}
 console.log('PASS: deterministic output, shared checksums and document structure.');
+const workflow=config.pages.find(page=>page.path==='/release-workflow/'),agreements=config.pages.find(page=>page.path==='/agreements/');
+if(!workflow.sections.some(section=>section.id==='submit-studio')||!agreements.sections.some(section=>section.id==='signature'&&section.paragraphs.some(text=>text.includes('Sign agreement'))))throw Error('Missing current release submission and private signing guidance');
+if(config.pages.some(page=>page.sections.some(section=>section.paragraphs.some(text=>/No upload portal|No digital-signature provider is configured|signing, payments and payouts are not active yet/.test(text)))))throw Error('Obsolete Studio capability guidance');
 for(const path of ['/service-specifications/','/master-ownership-and-costs/']){
   const page=config.pages.find(page=>page.path===path);
   if(!page||page.sections.length<4)throw Error('Missing substantive operational guidance');
