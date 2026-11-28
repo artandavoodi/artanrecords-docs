@@ -306,6 +306,13 @@
           ]
         },
         {
+          "id": "email",
+          "title": "Your verified email",
+          "paragraphs": [
+            "Legal identity shows the reply email recorded with your submitted details; it is not an editable contact field. To change your account email, open Settings → Account security → Change email. Enter the email-change codes sent to your current and new inboxes. The account address changes only after verification. Previously submitted details, existing invitations and signed documents keep their original recipient record; ask the label to review or reissue an invitation if needed."
+          ]
+        },
+        {
           "id": "review",
           "title": "Read before signing",
           "paragraphs": [
