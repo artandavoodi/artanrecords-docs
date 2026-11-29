@@ -309,7 +309,7 @@
           "id": "email",
           "title": "Your verified email",
           "paragraphs": [
-            "Legal identity shows the reply email recorded with your submitted details; it is not an editable contact field. To change your account email, open Settings → Account security → Change email. Enter the email-change codes sent to your current and new inboxes. The account address changes only after verification. Previously submitted details, existing invitations and signed documents keep their original recipient record; ask the label to review or reissue an invitation if needed."
+            "Legal identity shows the reply email recorded with your submitted details; it is not an editable contact field. To change your account email, open Account → Change email, or Settings → Account. Enter the email-change codes sent to your current and new inboxes. The account address changes only after verification. Previously submitted details, existing invitations and signed documents keep their original recipient record; ask the label to review or reissue an invitation if needed."
           ]
         },
         {
@@ -425,7 +425,7 @@
           "id": "private",
           "title": "What not to enter",
           "paragraphs": [
-            "Studio access is by invitation during the current rollout. Use the account page for email-and-password sign-in or recovery; public signup and Google sign-in are hidden. Home separates Overview, Shortcuts and Access. Settings → Overview lets you choose and reorder Home shortcuts. Artist profile holds profile edits; username and legal identity changes require their separate reviews and do not rewrite signed records. Never put passwords, signatures, payment-card details, bank details or tax documents in profile fields or public enquiries."
+            "Studio access is by invitation during the current rollout. Use the account page for email-and-password sign-in or recovery; public signup and Google sign-in are hidden. Home separates Overview, Shortcuts and Access. Settings → Overview lets you choose and reorder Home shortcuts. Help Center groups guidance and label contact links; Account below it opens sign-in, email and recovery controls. Subscription & billing is hidden during this rollout. Artist profile holds profile edits; username and legal identity changes require their separate reviews and do not rewrite signed records. Never put passwords, signatures, payment-card details, bank details or tax documents in profile fields or public enquiries."
           ]
         }
       ]
